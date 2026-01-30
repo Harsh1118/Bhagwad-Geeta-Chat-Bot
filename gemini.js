@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from "https://esm.sh/@google/generative-ai@0.21.0";
 
 // Your API Key from the file
-const API_KEY = "AIzaSyBDtYZAnXUgSkQvgATShoQ5X8sZuZQb8aA"; 
+const API_KEY = "Use Your Own API Key from Google AI Studio"; 
 
 const genAI = new GoogleGenerativeAI(API_KEY);
 
@@ -35,4 +35,5 @@ export async function askGemini(prompt) {
     console.error("Gemini API Error:", error);
     throw error;
   }
+
 }
